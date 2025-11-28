@@ -1,0 +1,12 @@
+What is the capital of India?
+Delhi
+Mumbai
+Kolkata
+Chennai
+1
+Who developed C++?
+Dennis Ritchie
+Bjarne Stroustrup
+Guido van Rossum
+James Gosling
+2
